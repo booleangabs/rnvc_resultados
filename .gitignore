@@ -1,2 +1,21 @@
 notebooks/
 audit/
+
+# From here on common python gitignore items
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.venv/
+venv/
+.env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
